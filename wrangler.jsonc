@@ -8,5 +8,7 @@
     "not_found_handling": "404-page",
     // /projetos serve projetos.html e /projetos.html redireciona para /projetos.
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // Exigido pelo `npx wrangler preview`, que o Workers Builds roda nas branches. Pode ficar vazio.
+  "previews": {}
 }
